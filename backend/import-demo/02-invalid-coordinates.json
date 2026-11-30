@@ -1,0 +1,70 @@
+[
+  {
+    "name": "Часы на пристани",
+    "coordinates": {
+      "x": 12,
+      "y": 34
+    },
+    "oscarsCount": 2,
+    "budget": 12000000,
+    "totalBoxOffice": 35.5,
+    "mpaaRating": "PG",
+    "director": {
+      "name": "Лидия Ветрова",
+      "hairColor": "BLACK",
+      "nationality": "SPAIN"
+    },
+    "screenwriter": null,
+    "operator": {
+      "name": "Борис Ланской",
+      "eyeColor": "GREEN",
+      "hairColor": "BLACK",
+      "nationality": "INDIA",
+      "weight": 72,
+      "location": {
+        "x": 10.5,
+        "y": 20,
+        "name": "Съёмочный павильон «Маяк»"
+      }
+    },
+    "length": 105,
+    "goldenPalmCount": 1,
+    "usaBoxOffice": 8000000,
+    "tagline": "Море отсчитывает время",
+    "genre": "ADVENTURE"
+  },
+  {
+    "name": "За краем карты",
+    "coordinates": {
+      "x": -404,
+      "y": 34
+    },
+    "oscarsCount": 2,
+    "budget": 12000000,
+    "totalBoxOffice": 35.5,
+    "mpaaRating": "PG",
+    "director": {
+      "name": "Лидия Ветрова",
+      "hairColor": "BLACK",
+      "nationality": "SPAIN"
+    },
+    "screenwriter": null,
+    "operator": {
+      "name": "Борис Ланской",
+      "eyeColor": "GREEN",
+      "hairColor": "BLACK",
+      "nationality": "INDIA",
+      "weight": 72,
+      "location": {
+        "x": 10.5,
+        "y": 20,
+        "name": "Съёмочный павильон «Маяк»"
+      }
+    },
+    "length": 105,
+    "goldenPalmCount": 1,
+    "usaBoxOffice": 8000000,
+    "tagline": "Дальше только ветер",
+    "genre": "ADVENTURE"
+  }
+]

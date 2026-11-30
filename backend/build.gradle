@@ -1,0 +1,42 @@
+plugins {
+    id 'java'
+    id 'war'
+}
+
+group = 'lab'
+version = '1.0'
+
+java {
+    sourceCompatibility = JavaVersion.VERSION_17
+    targetCompatibility = JavaVersion.VERSION_17
+}
+
+tasks.withType(JavaCompile).configureEach {
+    options.encoding = 'UTF-8'
+}
+
+repositories {
+    mavenCentral()
+}
+
+dependencies {
+    compileOnly 'jakarta.platform:jakarta.jakartaee-web-api:11.0.0-M1'
+    // Only the JPA part of EclipseLink. The "eclipselink" bundle also contains MOXy,
+    // which replaces the standard JSON provider of WildFly (Yasson).
+    implementation('org.eclipse.persistence:org.eclipse.persistence.jpa:4.0.8') {
+        exclude module: 'org.eclipse.persistence.moxy'
+    }
+
+    implementation 'jakarta.data:jakarta.data-api:1.0.0'
+    implementation 'com.fasterxml.jackson.core:jackson-databind:2.18.4'
+
+
+    compileOnly 'org.projectlombok:lombok:1.18.30'
+    annotationProcessor 'org.projectlombok:lombok:1.18.30'
+}
+
+war {
+    archiveFileName = 'lab1.war'
+    // фронтенд кладём в корень war, чтобы он открывался по адресу /movies/
+    from('../frontend/dist')
+}
